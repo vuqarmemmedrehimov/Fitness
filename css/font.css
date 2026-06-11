@@ -1,0 +1,24 @@
+@font-face {
+    font-family: "Avenir Next Rounded Std";
+    src: url(../font/Avenir/AvenirNextRoundedStd-Reg.woff2);
+}
+
+@font-face {
+    font-family: "Myriad Pro";
+    src: url(../font/Myriad/MYRIADPRO-REGULAR.OTF);
+}
+
+@font-face {
+    font-family: "Open Sans";
+    src: url('../font/Opensans/OpenSans-Regular.ttf');
+}
+
+@font-face {
+    font-family: "Proxima Nova";
+    src: url('../font/Proxima/ProximaNova-Regular.ttf');
+}
+
+@font-face {
+    font-family: Montserrat;
+    src: url('../font/Montserrat/Montserrat-Regular.ttf');
+}

@@ -1,0 +1,700 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    color: inherit;
+}
+
+header {
+    height: 100vh;
+    background: url(../img/headerbg.jpg) 55% 40%/cover;
+    text-align: center;
+    padding-top: 4.5vh;
+    position: relative;
+}
+
+menu li {
+    padding: 1px 0;
+}
+
+menu li a {
+    font: .8em/1.5 "Avenir Next Rounded Std";
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+#title {
+    text-align: right;
+    position: absolute;
+    bottom: 16vh;
+    left: 20px;
+}
+
+#title h1 {
+    font: 2em "Myriad Pro";
+    text-transform: uppercase;
+    color: #fff;
+
+    span {
+        color: #a2ca28;
+    }
+}
+
+#title h3 {
+    font: 1em "Myriad Pro";
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #fff;
+    padding-top: 10px;
+
+    span {
+        color: #f0604c;
+    }
+}
+
+.green {
+    background-color: #a1c927;
+}
+
+.cards {
+    padding-bottom: 8.8vh;
+}
+
+.card {
+    width: 100%;
+    text-align: center;
+    padding: 8.8vh 10px 0;
+}
+
+.card h4 {
+    font: 400 1.5em "Open Sans";
+    color: #eef5d8;
+    padding: 10px 0 15px;
+}
+
+.card p {
+    font: .875em/1.5 "Proxima Nova";
+    color: #eef5d8;
+    padding-bottom: 15px;
+}
+
+.card a {
+    font: .9em "Proxima Nova";
+    color: #eef5d8;
+}
+
+.info {
+    padding: 25px 0 40px;
+    text-align: center;
+    background-color: #fff;
+}
+
+.info h4 {
+    font: 100 .9em Montserrat;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #fd634e;
+}
+
+.info h2 {
+    font: 300 2em "Open Sans";
+    text-transform: uppercase;
+    color: #a2ca28;
+    padding: 10px 0 20px;
+}
+
+.info i {
+    color: #e3e9ea;
+}
+
+.info p {
+    font: .9em/26px "Open Sans";
+    color: #656e74;
+    padding: 20px 0 15px;
+}
+
+.info a {
+    font: .9em "Open Sans";
+    color: #aed043;
+    text-decoration: 1px underline #aed043;
+}
+
+.photo {
+    background: url('../img/fitness1.jpg') center/cover;
+    width: 100%;
+    height: 50vh;
+    position: relative;
+}
+
+.user {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+}
+
+.user p,
+.user2 p {
+    display: inline-block;
+    color: #fff;
+    font: .8em "Open Sans";
+
+    span {
+        color: #f7614c;
+    }
+
+    padding-right: 5px;
+}
+
+.user img,
+.user2 img {
+    width: 20px;
+    float: right;
+}
+
+.photo2 {
+    background: url('../img/fitness2.jpg') center/cover;
+    width: 100%;
+    height: 50vh;
+    position: relative;
+}
+
+.user2 {
+    position: absolute;
+    left: 10px;
+    bottom: 10px;
+}
+
+.run {
+    background: url('../img/run.jpg') 85%20%;
+    height: 50vh;
+    width: 100%;
+}
+
+.seaside {
+    background: url('../img/seaside.jpg') 50% 50%/cover;
+    height: 50vh;
+    width: 100%;
+    position: relative;
+}
+
+.august {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+}
+
+.august h2 {
+    font: 100 .9em Montserrat;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+.health {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+}
+
+.health h2 {
+    font: 100 .9em Montserrat;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #fff;
+    float: left;
+}
+
+.health i {
+    color: #fff;
+    font-size: 15px;
+}
+
+.red {
+    background-color: #fd634d;
+}
+
+.info2 {
+    height: 50vh;
+    width: 100%;
+    position: relative;
+    padding: 4vh 0 5.7vh 15px;
+    background-color: #fff;
+}
+
+.info2 h4 {
+    font: 100 .9em Montserrat;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #fd634e;
+}
+
+.info2 h2 {
+    font: 300 2em "Open Sans";
+    text-transform: uppercase;
+    color: #a2ca28;
+    padding: 2.5vh 0 6vh;
+}
+
+.info2 p {
+    width: 280px;
+    font: .9em/1.6 "Open Sans";
+    color: #656e74;
+}
+
+.info2 i {
+    position: absolute;
+    font-size: 30px;
+    color: #dee4e4;
+    top: 8.8vh;
+    right: 8vw;
+}
+
+.fun {
+    background-color: #aed043;
+    width: 100%;
+    height: 50vh;
+    padding: 8.8vh 0 0 15px;
+}
+
+.fun h2 {
+    font: 300 2em "Open Sans";
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+.fun p {
+    font: 400 .8em "Open Sans";
+    color: #ffffff;
+    padding-top: 15px;
+}
+
+.grape {
+    width: 100%;
+    height: 50vh;
+    background: url('../img/strawberry.jpg') 50% 50%/cover;
+}
+
+.avocado {
+    width: 100%;
+    height: 50vh;
+    background: url('../img/avocado.jpg') 50% 50%/cover;
+}
+
+.track {
+    width: 100%;
+    background-color: #fff;
+    padding: 30px 0 0 20px;
+    height: 50vh;
+    position: relative;
+}
+
+
+.track h4 {
+    font: 100 .7em Montserrat;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #fd634e;
+}
+
+.track h2 {
+    font: 300 1.5em "Open Sans";
+    text-transform: uppercase;
+    color: #a2ca28;
+    padding: 10px 0 20px;
+}
+
+.track p {
+    font: 400 .7em/1.6 "Open Sans";
+    color: #656e74;
+}
+
+.track img {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.improve {
+    width: 100%;
+    height: 50vh;
+    background-color: #a1c927;
+    position: relative;
+    padding: 30px 0 0 20px;
+}
+
+.improve h4 {
+    font: 100 17px Montserrat;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+.improve h2 {
+    font: 300 2em "Open Sans";
+    text-transform: uppercase;
+    color: #ffffff;
+    padding: 10px 0 20px;
+}
+
+.improve p {
+    font: .7em/1.6 "Open Sans";
+    color: #ffffff;
+}
+
+.improve img {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+}
+
+.idea {
+    height: 100vh;
+    width: 100%;
+    background: url('../img/footimg.jpg') 65% 50%/cover;
+    text-align: center;
+    padding: 50% 0 0 0;
+}
+
+.new h2 {
+    font: 400 1em "Open Sans";
+    line-height: 40px;
+    color: #ffffff;
+}
+
+.new p {
+    font: .7em "Open Sans";
+    line-height: 23px;
+    color: #ffffff;
+    width: 250px;
+    margin: auto;
+}
+
+.ftr {
+    background-color: #0c1119;
+    padding: 0 10px;
+}
+
+.resource {
+    width: 100%;
+    padding: 30px 0;
+}
+
+.resource h2, .us h2, .soc h2 {
+    font: 400 1em "Open Sans";
+    color: #ffffff;
+    padding-bottom: 20px;
+}
+
+.resource p, .us p {
+    font: .9em/1.5 "Open Sans";
+    color: #8297a7;
+}
+
+.us {
+    width: 100%;
+    padding: 30px 0;
+}
+
+.soc {
+    width: 100%;
+    padding: 30px 0;
+}
+
+.soc a {
+    font-size: 50px;
+}
+
+.fa-facebook {
+    color: #2e3092;
+}
+
+.fa-square-twitter {
+    color: #00adef;
+}
+
+.fa-square-youtube {
+    color: #ed3123;
+}
+
+.fa-linkedin {
+    color: #16198f;
+}
+
+.reg input {
+    padding: 18px 14px;
+    border-radius: 2px;
+    border: none;
+    outline: none;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.reg button {
+    background-color: #a1c927;
+    padding: 18px 14px;
+    width: 100%;
+    border: none;
+    color: #fff;
+    text-align: center;
+    border-radius: 2px;
+}
+
+
+@media only screen and (min-width: 768px) {
+    header {
+        text-align: initial;
+        padding: 4.5vh 50px;
+    }
+
+    menu {
+        float: right;
+        padding-top: 15px;
+    }
+
+    menu li {
+        display: inline-block;
+        padding: 0 2vw;
+    }
+
+    #title {
+        left: 7.2vw;
+    }
+
+    #title h1 {
+        font-size: 2.5em;
+    }
+
+    .container {
+        max-width: 1180px;
+        margin: auto;
+    }
+
+    .cards {
+        text-align: center;
+    }
+
+    .card {
+        text-align: left;
+        width: 24%;
+        display: inline-block;
+        padding: 110px 0 110px 3px;
+        margin-right: 8px;
+    }
+
+    .album1 {
+        height: 100vh;
+    }
+
+    .info {
+        width: 35%;
+        float: left;
+        padding: 45px 0 46px;
+        text-align: center;
+    }
+
+    .info h2 {
+        padding: 10px 0 20px;
+    }
+
+    .info p {
+        width: 300px;
+        margin: auto;
+        padding: 20px 0 10px;
+    }
+
+    .photo,
+    .photo2 {
+        width: 65%;
+        float: left;
+        height: 50vh;
+
+    }
+
+    .photo .user {
+        right: 40px;
+        bottom: 45px;
+    }
+
+    .photo2 .user2 {
+        left: 40px;
+        bottom: 45px;
+    }
+
+    .infrt {
+        float: right;
+    }
+
+    .album2 {
+        width: 100%;
+        height: 100vh;
+        vertical-align: top;
+    }
+
+    .run {
+        width: 35%;
+        float: left;
+    }
+
+    .seaside {
+        float: right;
+        width: 65%;
+    }
+
+    .august {
+        left: 60px;
+        top: 60px;
+    }
+
+    .health {
+        right: 60px;
+        top: 60px;
+    }
+
+    .info2 {
+        width: 35%;
+        float: left;
+        padding: 55px 0 0 35px;
+    }
+
+    .info2 i {
+        top: 55px;
+        right: 35px;
+    }
+
+    .fun {
+        width: 65%;
+        float: right;
+        padding: 65px 0 0 60px;
+
+        p {
+            padding-top: 30px;
+            width: 630px;
+        }
+    }
+
+    .album3 {
+        height: 100vh;
+    }
+
+    .grape {
+        width: 65%;
+        background: url('../img/strawberry.jpg') 50% 50%/cover;
+        float: left;
+    }
+
+
+    .avocado {
+        width: 35%;
+        background: url('../img/avocado.jpg') center/cover;
+        float: right;
+    }
+
+    .track {
+        float: left;
+        width: 65%;
+        padding: 55px 0 0 40px;
+    }
+
+    .track h2 {
+        padding: 15px 0 40px;
+        font-size: 2.3em;
+    }
+
+    .track p {
+        width: 72%;
+    }
+
+    .track img {
+        top: 55px;
+        right: 45px;
+    }
+
+    .improve {
+        float: right;
+        width: 35%;
+        padding: 55px 0 0 40px;
+    }
+
+    .improve h2 {
+        padding: 15px 0 33px;
+        font-size: 2.3em;
+    }
+
+    .improve p {
+        padding-top: 0;
+    }
+
+    .improve img {
+        top: 55px;
+        right: 45px;
+    }
+
+    .idea {
+        padding: initial;
+        padding-top: 240px;
+    }
+
+    .new h2 {
+        font-size: 2.8em;
+    }
+
+    .new p {
+        width: 500px;
+        font-size: 1em;
+        padding-top: 23px;
+    }
+    
+    .resource {
+        float: left;
+        width: 35%;
+    }
+
+    .about {
+        float: right;
+        width: 65%;
+    }
+
+    .us {
+        float: left;
+        width: 50%;
+        padding-bottom: 40px;
+    }
+
+    .soc {
+        float: right;
+        width: 50%;
+        padding-left: 20px;
+        padding-bottom: 60px;
+    }
+    
+    .ftr {
+        height: 40vh;
+    }
+
+    .us p, .resource p {
+        width: 400px;
+    }
+
+    .reg {
+        width: 100%;
+        display: table;
+    }
+
+    .reg input {
+        width: initial;
+        display: inline-block;
+        margin-right: 10px;
+    }
+
+    .email {
+        padding-right: 300px;
+    }
+
+    .reg button {
+        width: initial;
+        display: inline-block;
+    }
+}

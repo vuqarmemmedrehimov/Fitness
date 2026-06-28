@@ -8,11 +8,24 @@
 }
 
 header {
-    height: 100vh;
+    min-height: 100vh;
     background: url(../img/headerbg.jpg) 55% 40%/cover;
     text-align: center;
     padding-top: 4.5vh;
     position: relative;
+    overflow: hidden;
+}
+
+#linehd{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    opacity: .3;
+    background-color: #f0604c;
+    height: 11vh;
+    transform-origin: 100% 0;
+    transform: rotate(-2.5deg) skew(-2.5deg, 0);
 }
 
 menu li {
@@ -356,6 +369,8 @@ menu li a {
     background: url('../img/footimg.jpg') 65% 50%/cover;
     text-align: center;
     padding: 50% 0 0 0;
+    position: relative;
+    overflow: hidden;
 }
 
 .new h2 {
@@ -370,6 +385,36 @@ menu li a {
     color: #ffffff;
     width: 250px;
     margin: auto;
+}
+
+#lineft{
+    position: absolute;
+    bottom: 0px;
+    height: 40vh;
+    width: 100%;
+    background-color: #0c1119;
+    transform-origin: 100% 0;
+    transform: rotate(-4.5deg) skew(-4.5deg, 0);
+}
+
+#lineft1{
+    position: absolute;
+    bottom: 0px;
+    height: 40vh;
+    width: 100%;
+    background-color: #0c1119;
+    transform-origin: 0 100%;
+    transform: rotate(4.5deg) skew(4.5deg, 0);
+}
+
+#linered{
+    position: absolute;
+    bottom: 0px;
+    height: 5vh;
+    width: 100%;
+    background-color: #fd634e;
+    transform-origin: 0 100%;
+    transform: rotate(1.5deg) skew(1.5deg, 0);
 }
 
 .ftr {
